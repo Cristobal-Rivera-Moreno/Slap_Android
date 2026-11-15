@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stick: lands with a short overshoot. cubic-bezier(.34,1.56,.64,1) -->
+<pathInterpolator xmlns:android="http://schemas.android.com/apk/res/android"
+    android:controlX1="0.34" android:controlY1="1.56"
+    android:controlX2="0.64" android:controlY2="1" />

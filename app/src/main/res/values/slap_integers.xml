@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Peel-and-slap motion, ms -->
+    <integer name="slap_motion_peel">320</integer>
+    <integer name="slap_motion_stick">460</integer>
+    <integer name="slap_motion_stick_delay">140</integer>
+    <integer name="slap_motion_stick_stagger">70</integer>
+    <integer name="slap_motion_chip_tilt">350</integer>
+    <integer name="slap_motion_chip_color">200</integer>
+    <integer name="slap_motion_reduced_fade">150</integer>
+</resources>

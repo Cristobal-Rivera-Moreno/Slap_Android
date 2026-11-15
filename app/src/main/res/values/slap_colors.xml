@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Slap palette. One job per ink: red is HELLO and BEEN, yellow is selection, blue is you. -->
+<resources>
+    <!-- HELLO band, selected default mood (Hungry), BEEN stamp, closing/closed hours -->
+    <color name="slap_hello">#D02A23</color>
+    <!-- pressed state of HELLO surfaces -->
+    <color name="slap_hello_deep">#A8201A</color>
+    <!-- selection only: nav indicator, BEST MATCH, tonal Save, notes. Always ink text -->
+    <color name="slap_hi">#F3E14A</color>
+    <!-- you only: you-dot, avatar, focus ring. Never a place -->
+    <color name="slap_postal">#2B56CC</color>
+    <!-- Chill mood band -->
+    <color name="slap_chill">#2F7A4A</color>
+    <!-- Night out mood band -->
+    <color name="slap_night">#55308A</color>
+    <!-- primary text, primary buttons, selected outline, Wander mood band -->
+    <color name="slap_ink">#16161A</color>
+    <!-- secondary text, distances, struck-through closed names -->
+    <color name="slap_ink_soft">#4A4842</color>
+    <!-- placeholder, closed sticker band -->
+    <color name="slap_ink_mute">#6E6B63</color>
+    <!-- every sticker, card, sheet, search bar, floating control -->
+    <color name="slap_stock">#FFFEF7</color>
+    <!-- closed sticker body -->
+    <color name="slap_stock_faded">#EDEBE4</color>
+    <!-- navigation bar -->
+    <color name="slap_shell">#EFECE4</color>
+    <!-- map road strokes -->
+    <color name="slap_street">#E7E4DD</color>
+    <!-- map ground, Been/Me backgrounds -->
+    <color name="slap_concrete">#D3CFC6</color>
+    <!-- fact-strip hairlines -->
+    <color name="slap_concrete_deep">#BDB8AD</color>
+    <!-- map green space -->
+    <color name="slap_park">#BEC5AC</color>
+    <!-- street names on the map -->
+    <color name="slap_street_label">#8C887F</color>
+    <!-- closing-soon curl, shaded end -->
+    <color name="slap_curl_shade">#CFC6AF</color>
+    <!-- closing-soon curl, lit end -->
+    <color name="slap_curl_light">#EFE9DA</color>
+
+    <!-- Mood inks: band, selected chip fill, stamped history row. Band text is always slap_stock. -->
+    <color name="slap_mood_hungry">@color/slap_hello</color>
+    <color name="slap_mood_chill">@color/slap_chill</color>
+    <color name="slap_mood_wander">@color/slap_ink</color>
+    <color name="slap_mood_night">@color/slap_night</color>
+
+    <color name="slap_you_halo">#2E2B56CC</color>
+    <color name="slap_scrim">#7316161A</color>
+    <color name="slap_tonal_container">#FFD5DDF5</color>
+</resources>
